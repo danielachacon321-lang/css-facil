@@ -1,0 +1,318 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+*{
+    box-sizing:border-box;
+    /*border: white 1px solid*/
+}
+
+body{
+    margin:0;
+    padding:0;
+    
+}
+
+.navbar {
+    background-color: #020a1d !important;
+}
+
+.color1{
+    background-color: #020a1d;
+    height:300px;
+}
+
+.color3{
+    background-color: #071638;
+    font-family: "Pacifico", cursive;
+}
+.color4{
+     background-color: #102a66;
+}
+.color5{
+     background-color: #c59734;
+}
+
+
+/* COLOR TITULO*/
+H3{
+    font-family: "Pacifico", cursive;   
+    color:white;
+}
+/* navbar o menu*/
+.navbar-nav .nav-link{
+    font-family: "Pacifico", cursive;
+}
+.navbar-nav .nav-link:hover{
+    color: #F5C542;
+}
+/* puesta en escena*/
+
+.micky{
+  width: 400px;
+  height: 400px;
+  position: relative;
+  animation: puesta-escena 10s infinite;
+}
+@keyframes puesta-escena {
+  from {left: 0px;}
+  to {left: 850px;}
+}
+
+/* estirar y encoger*/
+
+.estirar  {
+    background-color: #071638;
+    animation: estirar 3s infinite;
+}
+
+@keyframes estirar {
+    0% {
+        width: 400px;
+        height: 400px;
+    }
+    25% {
+        width: 350px;
+        height: 250px;
+    }
+    50% {
+        width: 250px;
+        height: 350px;
+    }
+    75% {
+        width: 350px;
+        height: 250px;
+    }
+    100% {
+        width: 300px;
+        height: 300px;
+    }
+}
+
+/* anticipacion*/
+.anticipacion {
+    width: 400px;
+    height: 400px;
+    background-color: #c59734;
+    margin: 30px auto;
+    animation: anticipar 3s infinite;
+}
+
+@keyframes anticipar {
+    0% {
+        top: 100px;
+        transform: scaleY(1);
+    }
+
+    30% {
+        top: 130px;
+        transform: scaleY(0.7);
+    }
+
+    50% {
+        top: 0px;
+        transform: scaleY(1.1);
+    }
+
+    75% {
+        top: 50px;
+        transform: scaleY(1);
+    }
+
+    100% {
+        top: 100px;
+        transform: scaleY(1);
+    }
+}
+/*Acción directa y pose a pose*/
+.directa {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+    animation: poses 4s infinite;
+    text-align: center;
+}
+
+@keyframes poses {
+    0% {
+        transform: translate(0px, 0px);
+    }
+
+    25% {
+        transform: translate(50px, -30px);
+    }
+
+    50% {
+        transform: translate(100px, 0px);
+    }
+
+    75% {
+        transform: translate(50px, 30px);
+    }
+
+    100% {
+        transform: translate(0px, 0px);
+    }
+}
+
+/*Acción complementaria y superpuesta*/
+.complementaria  {
+    width: 400px;
+    height: 400px;
+    object-fit: contain;
+    animation: movimiento 3s infinite;
+}
+
+@keyframes movimiento {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(15deg);
+    }
+
+    50% {
+        transform: rotate(-15deg);
+    }
+
+    75% {
+        transform: rotate(10deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+/*Acelerar y desacelerar*/
+.acelerar  {
+    width: 400px;
+    height: 400px;
+    object-fit: contain;
+    background-color: #071638;
+    position: relative;
+    animation: velocidad 3s infinite;
+}
+
+@keyframes velocidad {
+    0%   { left: 0px; }
+    25%  { left: 20px; }
+    50%  { left: 100px; }
+    75%  { left: 120px; }
+    100% { left: 0px; }
+}
+
+/*arcos*/
+.arcos  {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+    position: relative;
+    background-color: #c59734;
+    animation: arco 3s infinite;
+}
+
+@keyframes arco {
+    0%   { left: 0px; top: 0px; }
+    25%  { left: 40px; top: -30px; }
+    50%  { left: 80px; top: -50px; }
+    75%  { left: 120px; top: -30px; }
+    100% { left: 0px; top: 0px; }
+}
+
+/*Acción secundaria*/
+.secundaria img {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+    background-color: #c59734;
+    position: relative;
+    animation: secundaria 3s infinite;
+}
+
+@keyframes secundaria {
+    0%   { left: 0px; top: 0px; }
+    25%  { left: 20px; top: -10px; }
+    50%  { left: 40px; top: 0px; }
+    75%  { left: 20px; top: 10px; }
+    100% { left: 0px; top: 0px; }
+}
+
+/*Ritmo y duración*/
+
+.ritmo  {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+    background-color:#071638 ;
+    position: relative;
+    animation: ritmo 5s infinite;
+}
+
+@keyframes ritmo {
+    0%   { left: 0px; }
+    25%  { left: 10px; }
+    50%  { left: 80px; }
+    75%  { left: 100px; }
+    100% { left: 0px; }
+}
+
+/*Exageración*/
+.exageracion img {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+    background-color:#071638;
+    position: relative;
+    animation: exagerar 3s infinite;
+}
+
+@keyframes exagerar {
+    0%   { left: 0px; }
+    25%  { left: 80px; }
+    50%  { left: -80px; }
+    75%  { left: 100px; }
+    100% { left: 0px; }
+}
+/*dibujo solido*/
+.dibujo-solido {
+    width: 300px;
+    height: 300px;
+    text-align: center;
+}
+
+.dibujo-solido img {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+    position: relative;
+    animation: solido 3s infinite;
+}
+
+@keyframes solido {
+    0%   { left: 0px; }
+    25%  { left: 20px; }
+    50%  { left: 40px; }
+    75%  { left: 20px; }
+    100% { left: 0px; }
+}
+
+.personalidad {
+    width: 300px;
+    height: 300px;
+    text-align: center;
+}
+
+.personalidad img {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+    position: relative;
+    animation: atractivo 3s infinite;
+}
+
+@keyframes atractivo {
+    0%   { left: 0px; }
+    25%  { left: 1000px; }
+    50%  { left: 0px; }
+    75%  { left: -100px; }
+    100% { left: 0px; }
+}
